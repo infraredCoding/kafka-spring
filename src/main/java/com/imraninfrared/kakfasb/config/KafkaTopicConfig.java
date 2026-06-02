@@ -8,6 +8,6 @@ import org.springframework.kafka.config.TopicBuilder;
 public class KafkaTopicConfig {
 
     public NewTopic KTopic() {
-        return TopicBuilder.name("Tickets").build();
+        return TopicBuilder.name("tickets").build();
     }
 }
